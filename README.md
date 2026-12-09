@@ -3,7 +3,6 @@
 🚀 **Senior Full-Stack & Mobile Engineer | 10 Years Experience**  
 Building high-performance, pixel-perfect mobile apps across **HealthTech, EdTech, Charity, E-Commerce & Social Platforms**.  
 I specialize in **React Native, TypeScript, Android (Java), iOS, and cross-platform video-centric applications**, and ship full-stack across **Next.js, Node.js, Cloudflare Workers and AI pipelines**.  
-🤖 **AI-augmented engineer:** I build with Claude Code, Cursor, Antigravity and OpenCode, and ship production systems with them (see below).  
 
 ---
 
@@ -146,7 +145,7 @@ I use AI as part of how I build, with the same engineering standards I'd hold a 
 
 ---
 
-### 🏆 Achievements & Badges
+### 🏆 Achievements
 ![Profile Views](https://komarev.com/ghpvc/?username=Rishu2505&style=flat-square&color=blue)
 ![GitHub followers](https://img.shields.io/github/followers/Rishu2505?style=for-the-badge&color=brightgreen)
 ![GitHub Stars](https://img.shields.io/badge/Stars-100+-yellow?style=for-the-badge)
@@ -165,31 +164,47 @@ I use AI as part of how I build, with the same engineering standards I'd hold a 
 ![Community](https://img.shields.io/badge/STRNG-14M%2B%20Community-brightgreen?style=for-the-badge)
 
 
+
+
 ### 📊 GitHub Insights
 
 <p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rishu2505&theme=tokyonight"
-    width="420"
-    alt="GitHub Stats"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rishu2505&theme=tokyonight"
-    width="420"
-    alt="Most Used Languages"
-  />
+  <a href="https://gitshine.com/stats/Rishu2505">
+    <img
+      src="https://gitshine.com/card/Rishu2505?theme=day"
+      width="100%"
+      alt="GitHub Contributions, Stats and Languages"
+    />
+  </a>
 </p>
 
 ---
 
-### 🔥 Contribution Graph
+
+### 🏆 GitHub Trophies & Achievements
 
 <p align="center">
-  <img
-    src="https://ghchart.rshah.org/7aa2f7/Rishu2505"
-    width="860"
-    alt="GitHub Contribution Heatmap"
-  />
+  <a href="https://github.com/Rishu2505?tab=achievements">
+    <img
+      src="https://img.shields.io/badge/View-GitHub%20Achievements-7AA2F7?style=for-the-badge&logo=github&logoColor=white"
+      alt="GitHub Achievements"
+    />
+  </a>
+  <a href="https://gitshine.com/achievements">
+    <img
+      src="https://img.shields.io/badge/View-Developer%20Badges-BB9AF7?style=for-the-badge&logo=github&logoColor=white"
+      alt="Developer Badges"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://gitshine.com/stats/Rishu2505#badges">
+    <img
+      src="https://gitshine.com/badges/Rishu2505"
+      alt="Rishu2505's GitHub Badges"
+    />
+  </a>
 </p>
 
 ---
